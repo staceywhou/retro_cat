@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 Feed The Internet Cat! 🐟</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Starry background -->
+    <div class="stars"></div>
+
+    <!-- Under Construction GIF -->
+    <div class="construction-banner">
+        <img src="https://web.archive.org/web/19961112210735im_/http://www.awa.com/animate/construct2.gif" alt="Under Construction" onerror="this.style.display='none'">
+        <span class="blink">🚧 THIS SITE IS TOTALLY AWESOME 🚧</span>
+        <img src="https://web.archive.org/web/19961112210735im_/http://www.awa.com/animate/construct2.gif" alt="Under Construction" onerror="this.style.display='none'">
+    </div>
+
+    <!-- Visitor Counter -->
+    <div class="counter-box">
+        <img src="https://web.archive.org/web/19990508141014im_/http://www.netins.net/showcase/brokaw/gif/new.gif" alt="New!" onerror="this.style.display='none'">
+        <span>You are visitor #<span id="visitor-count">???</span></span>
+        <img src="https://web.archive.org/web/19990508141014im_/http://www.netins.net/showcase/brokaw/gif/new.gif" alt="New!" onerror="this.style.display='none'">
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1 class="rainbow-text">
+            🌟 ✨ WELCOME TO THE LEGENDARY CAT FEEDING ZONE ✨ 🌟
+        </h1>
+
+        <marquee behavior="scroll" direction="left" class="marquee">
+            🐱 Feed the cat! 🐟 Drag the fish! 🎵 Enjoy the music! 🎉 Sign the guestbook! 🌈 Have fun! 🎊
+        </marquee>
+
+        <!-- Cat Stats Dashboard -->
+        <div class="stats-panel">
+            <div class="stat-item">
+                <span class="stat-label">😺 Cat Mood:</span>
+                <span id="cat-mood" class="stat-value blink">HUNGRY</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">🐟 Times Fed:</span>
+                <span id="feed-count" class="stat-value">0</span>
+            </div>
+        </div>
+
+        <!-- Video Player Section -->
+        <div class="video-section">
+            <h2 class="section-title">🎵 THE LEGENDARY OIIA CAT VIDEO 🎵</h2>
+            <div class="video-wrapper">
+                <iframe
+                    id="cat-video"
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/IxX_QHay02M?autoplay=0"
+                    title="OIIA Cat Video"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Interactive Cat Feeding Zone -->
+        <div class="feeding-zone">
+            <h2 class="section-title">🐟 DRAG THE FISH TO FEED THE CAT! 🐟</h2>
+
+            <div class="game-area">
+                <!-- Cat Animation -->
+                <div id="cat-container" class="cat-container">
+                    <div id="animated-cat" class="animated-cat">
+                        <pre class="cat-ascii" id="cat-ascii">
+   /\_/\
+  ( o.o )
+   > ^ <
+  /|   |\
+ (_|   |_)
+                        </pre>
+                        <div id="cat-speech" class="speech-bubble hidden">FEED ME!</div>
+                    </div>
+                </div>
+
+                <!-- Draggable Fish -->
+                <div id="fish-container" class="fish-container">
+                    <div class="fish draggable" id="fish" draggable="true">
+                        <pre class="fish-ascii">
+  ><((((°>
+                        </pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feed Result -->
+            <div id="feed-result" class="feed-result hidden"></div>
+        </div>
+
+        <!-- Dancing Cats -->
+        <div class="dancing-cats">
+            <span class="dancing-cat">😺</span>
+            <span class="dancing-cat">😸</span>
+            <span class="dancing-cat">😻</span>
+            <span class="dancing-cat">😽</span>
+            <span class="dancing-cat">🐱</span>
+        </div>
+
+        <!-- Guestbook Section -->
+        <div class="guestbook-section">
+            <h2 class="section-title">📝 SIGN MY GUESTBOOK! 📝</h2>
+
+            <div class="guestbook-form">
+                <input type="text" id="guest-name" placeholder="Your Name" maxlength="50">
+                <textarea id="guest-message" placeholder="Leave a message about the cat!" rows="3" maxlength="200"></textarea>
+                <button id="sign-guestbook" class="retro-button">✍️ Sign Guestbook</button>
+            </div>
+
+            <div id="guestbook-entries" class="guestbook-entries"></div>
+        </div>
+
+        <!-- Web Rings Section -->
+        <div class="webring">
+            <p class="blink">🔗 Cool Cat Sites Webring 🔗</p>
+            <p>
+                <a href="#" onclick="alert('This is a retro simulation!'); return false;">« Previous</a> |
+                <a href="#" onclick="alert('You are here!'); return false;">Random</a> |
+                <a href="#" onclick="alert('This is a retro simulation!'); return false;">Next »</a>
+            </p>
+        </div>
+
+        <!-- Best Viewed In -->
+        <div class="best-viewed">
+            <img src="https://web.archive.org/web/20091020235153im_/http://geocities.com/Area51/Chamber/4296/netscape.gif" alt="Best viewed in Netscape" onerror="this.style.display='none'">
+            <p class="small-text">Best viewed at 800x600 resolution in Netscape Navigator 4.0</p>
+            <p class="small-text blink">Last updated: <span id="last-updated"></span></p>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
